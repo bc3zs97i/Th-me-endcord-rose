@@ -1,0 +1,195 @@
+{
+  "name": "Pink Anime",
+  "description": "Black interface with fuchsia text and icons, using the supplied anime wallpaper.",
+  "authors": [
+    {
+      "name": "Maxence"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "HEADER_SECONDARY": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "TEXT_NORMAL": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "TEXT_MUTED": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "TEXT_LINK": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "CHANNEL_ICON": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "CHAT_BACKGROUND": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "KEYBOARD": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#F044B8",
+      "#F044B8",
+      "#F044B8"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#000000",
+      "#000000",
+      "#000000"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#FFFFFF",
+    "PRIMARY_200": "#FFFFFF",
+    "PRIMARY_300": "#A0A0A0",
+    "PRIMARY_400": "#A0A0A0",
+    "PRIMARY_500": "#555555",
+    "PRIMARY_600": "#333333",
+    "PRIMARY_700": "#222222",
+    "PRIMARY_800": "#111111",
+    "PRIMARY_900": "#000000",
+    "BRAND_260": "#F044B8",
+    "BRAND_360": "#F044B8",
+    "BRAND_500": "#F044B8",
+    "BRAND_560": "#F044B8",
+    "GREEN_360": "#A0A0A0",
+    "RED_400": "#A0A0A0",
+    "YELLOW_300": "#A0A0A0"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/bc3zs97i/Vert/main/Pink-Anime-Wallpaper.jpg",
+    "blur": 0,
+    "alpha": 1
+  }
+}
