@@ -1,6 +1,7 @@
+
 {
   "name": "Pink Anime",
-  "description": "Black interface with fuchsia text and icons, using the supplied anime wallpaper.",
+  "description": "Black interface with orange text and icons, using the supplied wallpaper.",
   "authors": [
     {
       "name": "Maxence"
@@ -8,219 +9,63 @@
   ],
   "spec": 2,
   "semanticColors": {
-    "HEADER_PRIMARY": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "HEADER_SECONDARY": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "TEXT_NORMAL": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "TEXT_MUTED": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "TEXT_LINK": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "TEXT_DANGER": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "TEXT_POSITIVE": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "TEXT_WARNING": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "CHANNELS_DEFAULT": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "CHANNEL_ICON": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "INTERACTIVE_NORMAL": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "INTERACTIVE_HOVER": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "INTERACTIVE_ACTIVE": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "INTERACTIVE_MUTED": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "STATUS_ONLINE": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "STATUS_IDLE": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "STATUS_DND": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "STATUS_OFFLINE": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "SCROLLBAR_THIN_THUMB": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "SCROLLBAR_AUTO_THUMB": [
-      "#F044B8",
-      "#F044B8",
-      "#F044B8"
-    ],
-    "BACKGROUND_PRIMARY": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_SECONDARY": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_SECONDARY_ALT": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_TERTIARY": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_ACCENT": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_FLOATING": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MOBILE_PRIMARY": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MOBILE_SECONDARY": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_NESTED_FLOATING": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MESSAGE_HOVER": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MODIFIER_HOVER": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MODIFIER_ACTIVE": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MODIFIER_SELECTED": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "BACKGROUND_MODIFIER_ACCENT": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "CHANNELTEXTAREA_BACKGROUND": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "CHAT_BACKGROUND": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "KEYBOARD": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "SCROLLBAR_THIN_TRACK": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ],
-    "SCROLLBAR_AUTO_TRACK": [
-      "#000000",
-      "#000000",
-      "#000000"
-    ]
+    "HEADER_PRIMARY": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "HEADER_SECONDARY": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "TEXT_NORMAL": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "TEXT_MUTED": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "TEXT_LINK": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "TEXT_DANGER": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "TEXT_POSITIVE": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "TEXT_WARNING": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "CHANNELS_DEFAULT": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "CHANNEL_ICON": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "INTERACTIVE_NORMAL": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "INTERACTIVE_HOVER": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "INTERACTIVE_ACTIVE": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "INTERACTIVE_MUTED": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "STATUS_ONLINE": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "STATUS_IDLE": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "STATUS_DND": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "STATUS_OFFLINE": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "SCROLLBAR_THIN_THUMB": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "SCROLLBAR_AUTO_THUMB": ["#FF8C00", "#FF8C00", "#FF8C00"],
+    "BACKGROUND_PRIMARY": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_SECONDARY": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_SECONDARY_ALT": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_TERTIARY": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_ACCENT": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_FLOATING": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MOBILE_PRIMARY": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MOBILE_SECONDARY": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_NESTED_FLOATING": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MESSAGE_HOVER": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MODIFIER_HOVER": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#000000", "#000000", "#000000"],
+    "BACKGROUND_MODIFIER_ACCENT": ["#000000", "#000000", "#000000"],
+    "CHANNELTEXTAREA_BACKGROUND": ["#000000", "#000000", "#000000"],
+    "CHAT_BACKGROUND": ["#000000", "#000000", "#000000"],
+    "KEYBOARD": ["#000000", "#000000", "#000000"],
+    "SCROLLBAR_THIN_TRACK": ["#000000", "#000000", "#000000"],
+    "SCROLLBAR_AUTO_TRACK": ["#000000", "#000000", "#000000"]
   },
   "rawColors": {
-    "PRIMARY_100": "#F044B8",
-    "PRIMARY_200": "#F044B8",
-    "PRIMARY_300": "#F044B8",
-    "PRIMARY_400": "#F044B8",
-    "PRIMARY_500": "#F044B8",
+    "PRIMARY_100": "#FF8C00",
+    "PRIMARY_200": "#FF8C00",
+    "PRIMARY_300": "#FF8C00",
+    "PRIMARY_400": "#FF8C00",
+    "PRIMARY_500": "#FF8C00",
     "PRIMARY_600": "#000000",
     "PRIMARY_700": "#000000",
     "PRIMARY_800": "#000000",
     "PRIMARY_900": "#000000",
-    "BRAND_260": "#F044B8",
-    "BRAND_360": "#F044B8",
-    "BRAND_500": "#F044B8",
-    "BRAND_560": "#F044B8",
-    "GREEN_360": "#F044B8",
-    "RED_400": "#F044B8",
-    "YELLOW_300": "#F044B8"
+    "BRAND_260": "#FF8C00",
+    "BRAND_360": "#FF8C00",
+    "BRAND_500": "#FF8C00",
+    "BRAND_560": "#FF8C00",
+    "GREEN_360": "#FF8C00",
+    "RED_400": "#FF8C00",
+    "YELLOW_300": "#FF8C00"
   },
   "background": {
     "url": "https://raw.githubusercontent.com/bc3zs97i/Th-me-endcord-rose/main/fond_marbre_noir.jpg",
